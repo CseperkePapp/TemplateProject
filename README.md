@@ -140,7 +140,7 @@ Projects may extend the filename convention in their overlay. For example, a rep
 
 See [TASK-SCOPE-GUIDELINES.md](TASK-SCOPE-GUIDELINES.md) for sizing guidance.
 
-Tasks go stale as the project moves. Reassess each task before starting it and sweep the open queue after big changes; see [TASK-FRESHNESS.md](TASK-FRESHNESS.md).
+Tasks and docs go stale as the project moves. Reassess each task before starting it, check a doc's `Verified:` date before relying on it, and sweep both after big changes; see [TASK-FRESHNESS.md](TASK-FRESHNESS.md).
 
 ### Task-first vs prompt-first execution
 
