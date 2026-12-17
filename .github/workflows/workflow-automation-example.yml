@@ -1,0 +1,35 @@
+name: Workflow Automation Example
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  workflow-automation:
+    name: Workflow Automation Checks
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Workflow automation typecheck
+        run: npm run workflow:typecheck
+
+      - name: Header validation
+        run: npm run validate-headers
+
+      - name: Workflow integrity tests
+        run: npm run workflow:test
