@@ -23,6 +23,7 @@ See [TASK-SCOPE-GUIDELINES.md](../TASK-SCOPE-GUIDELINES.md) for guidance on task
 **Priority:** P0 | P1 | P2 | P3 | P4
 **Created:** YYYY-MM-DD
 **Updated:** YYYY-MM-DD [optional]
+**Checked against:** branch@sha (YYYY-MM-DD) [open tasks; see TASK-FRESHNESS.md]
 **Completed:** YYYY-MM-DD [when done, or remove if not done]
 **Effort:** S | M | L | XL | -- [optional; add a short note if needed]
 **Dependencies:** none | TASK-NNN | TASK-NNN, TASK-NNN.N | free text [optional]
@@ -62,6 +63,7 @@ See [TASK-SCOPE-GUIDELINES.md](../TASK-SCOPE-GUIDELINES.md) for guidance on task
 **Priority:** P0 | P1 | P2 | P3 | P4
 **Created:** YYYY-MM-DD
 **Updated:** YYYY-MM-DD [optional]
+**Checked against:** branch@sha (YYYY-MM-DD) [open tasks; see TASK-FRESHNESS.md]
 **Completed:** YYYY-MM-DD [when done, or remove if not done]
 **Effort:** S | M | L | XL | -- [optional; add a short note if needed]
 **Dependencies:** none | TASK-NNN | TASK-NNN, TASK-NNN.N | free text [optional]
@@ -98,6 +100,7 @@ See [TASK-SCOPE-GUIDELINES.md](../TASK-SCOPE-GUIDELINES.md) for guidance on task
 **Priority:** P0 | P1 | P2 | P3 | P4
 **Created:** YYYY-MM-DD
 **Updated:** YYYY-MM-DD [optional]
+**Checked against:** branch@sha (YYYY-MM-DD) [open tasks; see TASK-FRESHNESS.md]
 **Parent:** [TASK-NNN](TASK-NNN-name.md)
 **Effort:** S | M | L | XL | -- [optional; add a short note if needed]
 **Dependencies:** none | TASK-NNN | TASK-NNN, TASK-NNN.N | free text [optional]
@@ -130,6 +133,7 @@ Note: Subtasks don't repeat Background - it lives in the parent task.
 | Priority | Yes | `P0`, `P1`, `P2`, `P3`, `P4` | Project priority scale |
 | Created | Yes | `YYYY-MM-DD` | When task was created |
 | Updated | No | `YYYY-MM-DD` | Last material revision to the task spec |
+| Checked against | Open tasks | `branch@sha (YYYY-MM-DD)` | Last commit at which the task was confirmed still valid. Refresh at every pickup check and sweep; see [TASK-FRESHNESS.md](../TASK-FRESHNESS.md) |
 | Completed | Conditional | `YYYY-MM-DD` | Required when `done` |
 | Parent | Subtasks only | Link to parent | Required for subtasks |
 | Effort | No | `S`, `M`, `L`, `XL`, `--` (+ optional short note) | Estimated scope/effort |

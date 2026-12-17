@@ -4,6 +4,7 @@
 **Priority:** P0 | P1 | P2 | P3 | P4
 **Created:** YYYY-MM-DD
 **Updated:** <!-- YYYY-MM-DD when materially revised; remove if unused -->
+**Checked against:** <!-- branch@sha (YYYY-MM-DD) when last confirmed still valid; see TASK-FRESHNESS.md -->
 **Completed:** <!-- YYYY-MM-DD when done -->
 **Parent:** <!-- [TASK-NNN](TASK-NNN-name.md) if this is a subtask; remove if standalone -->
 **Effort:** S | M | L | XL | -- <!-- optional; add a short note if needed -->

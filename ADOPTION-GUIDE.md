@@ -46,6 +46,7 @@ your-project/
         └── 000-WORKFLOW-SYSTEM/
             ├── DOCUMENT-TAXONOMY.md
             ├── TASK-SCOPE-GUIDELINES.md
+            ├── TASK-FRESHNESS.md
             ├── system-operating-agreement.md
             ├── headers/
             │   └── ...
@@ -64,6 +65,7 @@ cp -r /path/to/ai-project-workflow/headers docs/project-management/000-WORKFLOW-
 cp -r /path/to/ai-project-workflow/templates docs/project-management/000-WORKFLOW-SYSTEM/
 cp /path/to/ai-project-workflow/DOCUMENT-TAXONOMY.md docs/project-management/000-WORKFLOW-SYSTEM/
 cp /path/to/ai-project-workflow/TASK-SCOPE-GUIDELINES.md docs/project-management/000-WORKFLOW-SYSTEM/
+cp /path/to/ai-project-workflow/TASK-FRESHNESS.md docs/project-management/000-WORKFLOW-SYSTEM/
 cp /path/to/ai-project-workflow/system-operating-agreement.md docs/project-management/000-WORKFLOW-SYSTEM/
 ```
 

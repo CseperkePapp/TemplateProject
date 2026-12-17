@@ -9,6 +9,7 @@ This project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+- Added `TASK-FRESHNESS.md`: a pickup check before starting any task and a periodic sweep of open tasks, so tasks are reassessed as the project advances. Task headers gain an optional `Checked against: branch@sha (date)` field.
 - Added the optional creative review starter, offline HTML reporting, reusable project skill and automatic handoff rules.
 
 ## [1.4.0] - 2026-06-14

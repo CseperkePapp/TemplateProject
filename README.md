@@ -140,6 +140,8 @@ Projects may extend the filename convention in their overlay. For example, a rep
 
 See [TASK-SCOPE-GUIDELINES.md](TASK-SCOPE-GUIDELINES.md) for sizing guidance.
 
+Tasks go stale as the project moves. Reassess each task before starting it and sweep the open queue after big changes; see [TASK-FRESHNESS.md](TASK-FRESHNESS.md).
+
 ### Task-first vs prompt-first execution
 
 This workflow system supports both:
@@ -159,6 +161,7 @@ docs/project-management/
 │   ├── README.md
 │   ├── DOCUMENT-TAXONOMY.md
 │   ├── TASK-SCOPE-GUIDELINES.md
+│   ├── TASK-FRESHNESS.md
 │   ├── system-operating-agreement.md
 │   ├── headers/
 │   └── templates/
